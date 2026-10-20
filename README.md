@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Miniature Supercomputer Phones
 Privacy-first, open-hardware-inspired mobile compute platform.
 Each device is engineered as a pocketable supercomputer with:
