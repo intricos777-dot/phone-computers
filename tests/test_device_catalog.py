@@ -6,7 +6,7 @@
 import unittest
 from pathlib import Path
 
-REPO = Path("/home/livings/Projects/phone-computers")
+REPO = Path("/home/sin/Projects/phone-computers")
 
 
 class TestDeviceCatalog(unittest.TestCase):

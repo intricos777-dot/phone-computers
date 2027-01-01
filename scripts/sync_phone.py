@@ -61,7 +61,7 @@ SPECS_PATH = PHONE_COMPUTERS_DIR / "data" / "specs.json"
 
 # Try to find quantum-loop core
 _QB_CANDIDATES = [
-    Path("/home/livings/Projects/quantum-loop"),
+    Path("/home/sin/Projects/quantum-loop"),
     PHONE_COMPUTERS_DIR.parent / "quantum-loop",
     Path.home() / "Projects" / "quantum-loop",
 ]

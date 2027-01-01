@@ -20,7 +20,7 @@ from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 # Make phone-computers scripts importable
-REPO = Path("/home/livings/Projects/phone-computers")
+REPO = Path("/home/sin/Projects/phone-computers")
 sys.path.insert(0, str(REPO / "scripts"))
 
 
